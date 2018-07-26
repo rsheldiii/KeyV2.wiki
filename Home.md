@@ -1,1 +1,1 @@
-Welcome to the KeyV2 wiki!
+Welcome to the KeyV2 wiki! I haven't figured out what to put on the main page yet. Check out the sidebar on the right for in-depth documentation.
