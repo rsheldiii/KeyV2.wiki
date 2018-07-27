@@ -23,6 +23,8 @@ A relatively new concept, a keycap shape is now expected to fit inside of an env
 1. is 1.5 times wider and taller than the keycap itself (in the x/y plane)
 2. exactly touches the top of the keycap's dish
 
+note that the envelope has nothing to do with the actual shape of the key. The envelope is the hull of two squares, one representing the bottom of the keycap and the other representing the top.
+
 #2 is very interesting to anyone looking to design a new dish profile. As an axiom, the plane defined by the tilt, skew, and dimensions of the top of the keycap is considered to be the absolute top of any keycap that does not have an inverted dish. that means that if you try to render anything outside of that - the stem, the supports, what have you - it will get cut off and you won't see it. The one exception, of course, is inverted dishing, where the dish is the only thing allowed outside of this boundary.
 
 ## 'Dishing', and 'Inside'
