@@ -38,7 +38,7 @@ Fill the keycap. Currently broken :(
 Give the keycap no stem at all. Good for artisans, if the stem will be cast separately
 
 #### cherry(slop):
-Use a cherry stem, with a slop factor. Default
+Use a cherry stem, with a slop factor. Default is 0.3mm, which shaves off 0.15mm from each side, and a few other places
 
 #### alps(slop):
 Use an alps stem, with a slop factor. 
