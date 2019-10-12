@@ -23,7 +23,7 @@ Invert the dish on the keycap. Mostly used for spacebars in conjunction with the
 Rotate the stem 90 degrees. Since the default cherry stem is asymmetric this is needed in situations where the switch is rotated.
 
 #### stabilized(mm=12, vertical = false, type="costar_stabilizer"):
-Add stabilizers to the keycap `mm` distance away. 12 (for backspace et al) and 50 (for space) are normal values here. Vertical arranges them vertically. Type is the `stem_type` that will be used, and defaults to [`costar_stabilizer`](https://deskthority.net/wiki/Stabiliser#Costar), which is just an alias for `cherry` stem. If you have [cherry stabilizers](https://deskthority.net/wiki/Stabiliser#Cherry) switch `type` to `cherry_stabilizer`.
+Add stabilizers to the keycap `mm` distance away. 12mm (for backspace et al) and 50mm (for space) are normal values here. `vertical` arranges them vertically. `type` is the `stem_type` that will be used, and defaults to [`costar_stabilizer`](https://deskthority.net/wiki/Stabiliser#Costar), which is just an alias for `cherry` stem. If you have [cherry stabilizers](https://deskthority.net/wiki/Stabiliser#Cherry) switch `type` to `cherry_stabilizer`.
 
 #### dishless():
 Disable the dish
